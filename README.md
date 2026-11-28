@@ -3,6 +3,8 @@
 A lightweight, modern Chrome Extension (Manifest V3) that injects an AI chatbot directly into your YouTube watch page. It automatically reads the current video ID, fetches its transcript, and allows you to ask questions, request summaries, and extract key insights without leaving the video tab.
 
 ---
+Preview
+![](https://github.com/whyash27/YouTube-Video-Chrome-Plugin/blob/main/Screenshot%202026-11-28%20135726.png)
 
 ## 🌟 Features
 
